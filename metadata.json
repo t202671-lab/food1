@@ -1,0 +1,6 @@
+{
+  "name": "초록 급식 탐험대",
+  "description": "가상 식판으로 나만의 저탄소 건강 식단을 설계하고, 우리 학교 로컬 식재료의 산지와 탄소 발자국을 탐험하는 친환경 식생활 교육 플랫폼입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

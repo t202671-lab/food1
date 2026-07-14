@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Noto Sans KR', sans-serif;
+  --font-display: 'Jua', sans-serif;
+}
+
+/* Custom styles for styling elements */
+body {
+  font-family: var(--font-sans);
+  background-color: #f4f6f9;
+  color: #1e293b;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
